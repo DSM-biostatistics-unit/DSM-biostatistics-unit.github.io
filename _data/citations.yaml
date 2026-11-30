@@ -283,4 +283,17 @@
   link: https://doi.org/10.3389/fonc.2023.1133348
   plugin: sources.py
   file: sources.yaml
-  
+- id: arxiv:2609.05294
+  title: Learning from VAE Errors to support ECG-based Differential Diagnosis of Myocardial Scar
+  authors:
+  - Shayan Sharifi
+  - Riccardo Treu
+  - Ilaria Gandin
+  - Federico Garoia
+  - Marco Merlo
+  - Giulia Cisotto
+  publisher: arXiv preprint
+  date: '2026-09-04'
+  link: https://arxiv.org/abs/2609.05294
+  plugin: sources.py
+  file: sources.yaml
