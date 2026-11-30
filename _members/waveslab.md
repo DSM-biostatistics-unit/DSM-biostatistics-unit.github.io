@@ -1,6 +1,6 @@
 ---
 name: Waves Lab 
-image: images/waveslab_logo.png
+image: images/waveslab_logo2.png
 role: collaborator
 description: PI Giulia Cisotto
 affiliation: University of Trieste
